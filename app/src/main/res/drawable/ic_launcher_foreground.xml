@@ -1,0 +1,68 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer Glow Target Ring -->
+    <path
+        android:strokeColor="#39FF14"
+        android:strokeWidth="3.5"
+        android:fillColor="#00000000"
+        android:pathData="M 54,24 A 30,30 0 1,1 53.9,24 Z" />
+
+    <!-- Innermost Focal Ring -->
+    <path
+        android:strokeColor="#00FFFF"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M 54,39 A 15,15 0 1,1 53.9,39 Z" />
+
+    <!-- Center Target Core Spot -->
+    <path
+        android:fillColor="#FF007F"
+        android:pathData="M 54,49 A 5,5 0 1,1 53.9,49 Z" />
+
+    <!-- Left crosshair line -->
+    <path
+        android:strokeColor="#39FF14"
+        android:strokeWidth="3"
+        android:pathData="M 14,54 L 34,54" />
+
+    <!-- Right crosshair line -->
+    <path
+        android:strokeColor="#39FF14"
+        android:strokeWidth="3"
+        android:pathData="M 74,54 L 94,54" />
+
+    <!-- Top crosshair line -->
+    <path
+        android:strokeColor="#39FF14"
+        android:strokeWidth="3"
+        android:pathData="M 54,14 L 54,34" />
+
+    <!-- Bottom crosshair line -->
+    <path
+        android:strokeColor="#39FF14"
+        android:strokeWidth="3"
+        android:pathData="M 54,74 L 54,94" />
+
+    <!-- High-tech diagonal indicators -->
+    <path
+        android:strokeColor="#00FFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M 32,32 L 40,40" />
+    <path
+        android:strokeColor="#00FFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M 76,32 L 68,40" />
+    <path
+        android:strokeColor="#00FFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M 32,76 L 40,68" />
+    <path
+        android:strokeColor="#00FFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M 76,76 L 68,68" />
+
+</vector>

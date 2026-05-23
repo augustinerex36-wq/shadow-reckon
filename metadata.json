@@ -1,0 +1,6 @@
+{
+  "name": "Shadow Reckon",
+  "description": "An action-packed cartoonish combat tactical multiplayer game featuring neon visual aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
